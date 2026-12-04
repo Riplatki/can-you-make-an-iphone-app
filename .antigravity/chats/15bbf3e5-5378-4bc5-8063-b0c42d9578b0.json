@@ -88,6 +88,18 @@
       "created_at": "2026-12-04T14:48:54.401Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "ad1f1513-7058-469b-acc1-674aaf3732e3",
+      "role": "agent",
+      "content": "You don't need a Mac to build an `.ipa`! Here are the best ways to compile and install **Stickey** on your iPhone:\n\n### 1. GitHub Actions (Free & Easiest for Sideloading)\nGitHub provides free cloud **macOS runners** with Xcode preinstalled.\n- I can add a `.github/workflows/build-ipa.yml` file to this project right now.\n- You tap the **GitHub mark at the top of the chat** to sync the project to GitHub.\n- GitHub automatically compiles the Xcode project on a cloud Mac and gives you a downloadable **`Stickey.ipa`** under the **Actions** tab.\n- **To install on your iPhone (no Mac needed):**\n  - **SideStore** or **AltStore** (initial setup on Windows, then refreshes on-device) — best choice here because it supports app extensions like custom keyboards.\n  - **Sideloadly** (Windows) — signs and installs the `.ipa` with a free Apple ID (refreshes every 7 days; free Apple IDs allow 3 App IDs, and Stickey uses 2: the app + keyboard).\n\n### 2. Codemagic (Best for TestFlight / App Store, No Mac)\n[Codemagic](https://codemagic.io) offers free monthly macOS build minutes and connects directly to GitHub + App Store Connect.\n- If you have an **Apple Developer account ($99/yr)**, Codemagic can build, code-sign, and push Stickey straight to **TestFlight** so you can install it directly from Apple's TestFlight app with zero 7-day refresh limits.\n\n### 3. Cloud Mac Rental (If You Want Interactive Xcode)\nServices like **MacinCloud** or **MacStadium** let you rent a cloud Mac in your browser if you ever want to open Xcode visually.\n\n---\n\nWant me to add the **GitHub Actions workflow** (`.github/workflows/build-ipa.yml`) right now so GitHub builds `Stickey.ipa` automatically as soon as you connect a repo?",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "3f862892-5001-4fb6-8cad-a3fe624e640b",
+      "created_at": "2026-12-04T14:49:13.878Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
