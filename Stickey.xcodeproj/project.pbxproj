@@ -38,13 +38,13 @@
 			isa = PBXContainerItemProxy;
 			containerPortal = A00000010000000000000001 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = T00000020000000000000001;
+			remoteGlobalIDString = 300000020000000000000001;
 			remoteInfo = StickeyKeyboard;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		P00000010000000000000003 /* Embed Foundation Extensions */ = {
+		200000010000000000000003 /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
@@ -84,14 +84,14 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		P00000010000000000000002 /* Frameworks */ = {
+		200000010000000000000002 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		P00000020000000000000002 /* Frameworks */ = {
+		200000020000000000000002 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -101,17 +101,17 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		G00000010000000000000001 = {
+		100000010000000000000001 = {
 			isa = PBXGroup;
 			children = (
-				G00000010000000000000002 /* Shared */,
-				G00000010000000000000003 /* StickeyApp */,
-				G00000010000000000000004 /* StickeyKeyboard */,
-				G00000010000000000000005 /* Products */,
+				100000010000000000000002 /* Shared */,
+				100000010000000000000003 /* StickeyApp */,
+				100000010000000000000004 /* StickeyKeyboard */,
+				100000010000000000000005 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		G00000010000000000000002 /* Shared */ = {
+		100000010000000000000002 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
 				F00000010000000000000001 /* AppGroupConfig.swift */,
@@ -125,7 +125,7 @@
 			path = Shared;
 			sourceTree = "<group>";
 		};
-		G00000010000000000000003 /* StickeyApp */ = {
+		100000010000000000000003 /* StickeyApp */ = {
 			isa = PBXGroup;
 			children = (
 				F00000010000000000000011 /* StickeyApp.swift */,
@@ -141,7 +141,7 @@
 			path = StickeyApp;
 			sourceTree = "<group>";
 		};
-		G00000010000000000000004 /* StickeyKeyboard */ = {
+		100000010000000000000004 /* StickeyKeyboard */ = {
 			isa = PBXGroup;
 			children = (
 				F00000010000000000000021 /* KeyboardState.swift */,
@@ -153,7 +153,7 @@
 			path = StickeyKeyboard;
 			sourceTree = "<group>";
 		};
-		G00000010000000000000005 /* Products */ = {
+		100000010000000000000005 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				F00000020000000000000001 /* Stickey.app */,
@@ -165,14 +165,14 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		T00000010000000000000001 /* Stickey */ = {
+		300000010000000000000001 /* Stickey */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = C00000020000000000000001 /* Build configuration list for PBXNativeTarget "Stickey" */;
 			buildPhases = (
-				P00000010000000000000001 /* Sources */,
-				P00000010000000000000002 /* Frameworks */,
-				P00000010000000000000004 /* Resources */,
-				P00000010000000000000003 /* Embed Foundation Extensions */,
+				200000010000000000000001 /* Sources */,
+				200000010000000000000002 /* Frameworks */,
+				200000010000000000000004 /* Resources */,
+				200000010000000000000003 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
@@ -184,13 +184,13 @@
 			productReference = F00000020000000000000001 /* Stickey.app */;
 			productType = "com.apple.product-type.application";
 		};
-		T00000020000000000000001 /* StickeyKeyboard */ = {
+		300000020000000000000001 /* StickeyKeyboard */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = C00000030000000000000001 /* Build configuration list for PBXNativeTarget "StickeyKeyboard" */;
 			buildPhases = (
-				P00000020000000000000001 /* Sources */,
-				P00000020000000000000002 /* Frameworks */,
-				P00000020000000000000003 /* Resources */,
+				200000020000000000000001 /* Sources */,
+				200000020000000000000002 /* Frameworks */,
+				200000020000000000000003 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -211,10 +211,10 @@
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					T00000010000000000000001 = {
+					300000010000000000000001 = {
 						CreatedOnToolsVersion = 15.0;
 					};
-					T00000020000000000000001 = {
+					300000020000000000000001 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
@@ -227,19 +227,19 @@
 				en,
 				Base,
 			);
-			mainGroup = G00000010000000000000001;
-			productRefGroup = G00000010000000000000005 /* Products */;
+			mainGroup = 100000010000000000000001;
+			productRefGroup = 100000010000000000000005 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				T00000010000000000000001 /* Stickey */,
-				T00000020000000000000001 /* StickeyKeyboard */,
+				300000010000000000000001 /* Stickey */,
+				300000020000000000000001 /* StickeyKeyboard */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		P00000010000000000000004 /* Resources */ = {
+		200000010000000000000004 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -247,7 +247,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		P00000020000000000000003 /* Resources */ = {
+		200000020000000000000003 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -257,7 +257,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		P00000010000000000000001 /* Sources */ = {
+		200000010000000000000001 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -277,7 +277,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		P00000020000000000000001 /* Sources */ = {
+		200000020000000000000001 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -298,7 +298,7 @@
 /* Begin PBXTargetDependency section */
 		D00000020000000000000001 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = T00000020000000000000001 /* StickeyKeyboard */;
+			target = 300000020000000000000001 /* StickeyKeyboard */;
 			targetProxy = D00000010000000000000001 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
