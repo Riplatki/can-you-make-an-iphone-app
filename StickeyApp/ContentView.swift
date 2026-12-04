@@ -7,7 +7,7 @@ struct ContentView: View {
         TabView(selection: $selectedTab) {
             PlaygroundView()
                 .tabItem {
-                    Label("Try It", systemImage: "sparkles.rectangle.stack")
+                    Label("Try It", systemImage: "sparkles")
                 }
                 .tag(0)
 
