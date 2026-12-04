@@ -1,0 +1,475 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000010000000000000001 /* AppGroupConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000001 /* AppGroupConfig.swift */; };
+		B00000010000000000000002 /* StickerItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000002 /* StickerItem.swift */; };
+		B00000010000000000000003 /* BuiltInStickers.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000003 /* BuiltInStickers.swift */; };
+		B00000010000000000000004 /* StickerRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000004 /* StickerRenderer.swift */; };
+		B00000010000000000000005 /* StickerMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000005 /* StickerMatcher.swift */; };
+		B00000010000000000000006 /* StickerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000006 /* StickerStore.swift */; };
+		B00000010000000000000007 /* StickerCutoutProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000007 /* StickerCutoutProcessor.swift */; };
+		B00000010000000000000011 /* StickeyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000011 /* StickeyApp.swift */; };
+		B00000010000000000000012 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000012 /* ContentView.swift */; };
+		B00000010000000000000013 /* PlaygroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000013 /* PlaygroundView.swift */; };
+		B00000010000000000000014 /* StickerLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000014 /* StickerLibraryView.swift */; };
+		B00000010000000000000015 /* StickerCreatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000015 /* StickerCreatorView.swift */; };
+		B00000010000000000000016 /* SetupGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000016 /* SetupGuideView.swift */; };
+		B00000010000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000017 /* Assets.xcassets */; };
+		B00000020000000000000001 /* AppGroupConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000001 /* AppGroupConfig.swift */; };
+		B00000020000000000000002 /* StickerItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000002 /* StickerItem.swift */; };
+		B00000020000000000000003 /* BuiltInStickers.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000003 /* BuiltInStickers.swift */; };
+		B00000020000000000000004 /* StickerRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000004 /* StickerRenderer.swift */; };
+		B00000020000000000000005 /* StickerMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000005 /* StickerMatcher.swift */; };
+		B00000020000000000000006 /* StickerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000006 /* StickerStore.swift */; };
+		B00000020000000000000021 /* KeyboardState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000021 /* KeyboardState.swift */; };
+		B00000020000000000000022 /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000022 /* KeyboardViewController.swift */; };
+		B00000020000000000000023 /* KeyboardRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000023 /* KeyboardRootView.swift */; };
+		B00000030000000000000001 /* StickeyKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F00000020000000000000002 /* StickeyKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D00000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T00000020000000000000001;
+			remoteInfo = StickeyKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		P00000010000000000000003 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B00000030000000000000001 /* StickeyKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F00000010000000000000001 /* AppGroupConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroupConfig.swift; sourceTree = "<group>"; };
+		F00000010000000000000002 /* StickerItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerItem.swift; sourceTree = "<group>"; };
+		F00000010000000000000003 /* BuiltInStickers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuiltInStickers.swift; sourceTree = "<group>"; };
+		F00000010000000000000004 /* StickerRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerRenderer.swift; sourceTree = "<group>"; };
+		F00000010000000000000005 /* StickerMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerMatcher.swift; sourceTree = "<group>"; };
+		F00000010000000000000006 /* StickerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerStore.swift; sourceTree = "<group>"; };
+		F00000010000000000000007 /* StickerCutoutProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerCutoutProcessor.swift; sourceTree = "<group>"; };
+		F00000010000000000000011 /* StickeyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickeyApp.swift; sourceTree = "<group>"; };
+		F00000010000000000000012 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F00000010000000000000013 /* PlaygroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaygroundView.swift; sourceTree = "<group>"; };
+		F00000010000000000000014 /* StickerLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerLibraryView.swift; sourceTree = "<group>"; };
+		F00000010000000000000015 /* StickerCreatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerCreatorView.swift; sourceTree = "<group>"; };
+		F00000010000000000000016 /* SetupGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupGuideView.swift; sourceTree = "<group>"; };
+		F00000010000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F00000010000000000000018 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F00000010000000000000019 /* StickeyApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StickeyApp.entitlements; sourceTree = "<group>"; };
+		F00000010000000000000021 /* KeyboardState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardState.swift; sourceTree = "<group>"; };
+		F00000010000000000000022 /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardViewController.swift; sourceTree = "<group>"; };
+		F00000010000000000000023 /* KeyboardRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardRootView.swift; sourceTree = "<group>"; };
+		F00000010000000000000024 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F00000010000000000000025 /* StickeyKeyboard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StickeyKeyboard.entitlements; sourceTree = "<group>"; };
+		F00000020000000000000001 /* Stickey.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Stickey.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000020000000000000002 /* StickeyKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StickeyKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		P00000010000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		P00000020000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000010000000000000002 /* Shared */,
+				G00000010000000000000003 /* StickeyApp */,
+				G00000010000000000000004 /* StickeyKeyboard */,
+				G00000010000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000010000000000000002 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000001 /* AppGroupConfig.swift */,
+				F00000010000000000000002 /* StickerItem.swift */,
+				F00000010000000000000003 /* BuiltInStickers.swift */,
+				F00000010000000000000004 /* StickerRenderer.swift */,
+				F00000010000000000000005 /* StickerMatcher.swift */,
+				F00000010000000000000006 /* StickerStore.swift */,
+				F00000010000000000000007 /* StickerCutoutProcessor.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000003 /* StickeyApp */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000011 /* StickeyApp.swift */,
+				F00000010000000000000012 /* ContentView.swift */,
+				F00000010000000000000013 /* PlaygroundView.swift */,
+				F00000010000000000000014 /* StickerLibraryView.swift */,
+				F00000010000000000000015 /* StickerCreatorView.swift */,
+				F00000010000000000000016 /* SetupGuideView.swift */,
+				F00000010000000000000017 /* Assets.xcassets */,
+				F00000010000000000000018 /* Info.plist */,
+				F00000010000000000000019 /* StickeyApp.entitlements */,
+			);
+			path = StickeyApp;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000004 /* StickeyKeyboard */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000021 /* KeyboardState.swift */,
+				F00000010000000000000022 /* KeyboardViewController.swift */,
+				F00000010000000000000023 /* KeyboardRootView.swift */,
+				F00000010000000000000024 /* Info.plist */,
+				F00000010000000000000025 /* StickeyKeyboard.entitlements */,
+			);
+			path = StickeyKeyboard;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F00000020000000000000001 /* Stickey.app */,
+				F00000020000000000000002 /* StickeyKeyboard.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000010000000000000001 /* Stickey */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000020000000000000001 /* Build configuration list for PBXNativeTarget "Stickey" */;
+			buildPhases = (
+				P00000010000000000000001 /* Sources */,
+				P00000010000000000000002 /* Frameworks */,
+				P00000010000000000000004 /* Resources */,
+				P00000010000000000000003 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D00000020000000000000001 /* PBXTargetDependency */,
+			);
+			name = Stickey;
+			productName = Stickey;
+			productReference = F00000020000000000000001 /* Stickey.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T00000020000000000000001 /* StickeyKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000030000000000000001 /* Build configuration list for PBXNativeTarget "StickeyKeyboard" */;
+			buildPhases = (
+				P00000020000000000000001 /* Sources */,
+				P00000020000000000000002 /* Frameworks */,
+				P00000020000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StickeyKeyboard;
+			productName = StickeyKeyboard;
+			productReference = F00000020000000000000002 /* StickeyKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					T00000010000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					T00000020000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = C00000010000000000000001 /* Build configuration list for PBXProject "Stickey" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G00000010000000000000001;
+			productRefGroup = G00000010000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T00000010000000000000001 /* Stickey */,
+				T00000020000000000000001 /* StickeyKeyboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		P00000010000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000010000000000000017 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		P00000020000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		P00000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000010000000000000001 /* AppGroupConfig.swift in Sources */,
+				B00000010000000000000002 /* StickerItem.swift in Sources */,
+				B00000010000000000000003 /* BuiltInStickers.swift in Sources */,
+				B00000010000000000000004 /* StickerRenderer.swift in Sources */,
+				B00000010000000000000005 /* StickerMatcher.swift in Sources */,
+				B00000010000000000000006 /* StickerStore.swift in Sources */,
+				B00000010000000000000007 /* StickerCutoutProcessor.swift in Sources */,
+				B00000010000000000000011 /* StickeyApp.swift in Sources */,
+				B00000010000000000000012 /* ContentView.swift in Sources */,
+				B00000010000000000000013 /* PlaygroundView.swift in Sources */,
+				B00000010000000000000014 /* StickerLibraryView.swift in Sources */,
+				B00000010000000000000015 /* StickerCreatorView.swift in Sources */,
+				B00000010000000000000016 /* SetupGuideView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		P00000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000020000000000000001 /* AppGroupConfig.swift in Sources */,
+				B00000020000000000000002 /* StickerItem.swift in Sources */,
+				B00000020000000000000003 /* BuiltInStickers.swift in Sources */,
+				B00000020000000000000004 /* StickerRenderer.swift in Sources */,
+				B00000020000000000000005 /* StickerMatcher.swift in Sources */,
+				B00000020000000000000006 /* StickerStore.swift in Sources */,
+				B00000020000000000000021 /* KeyboardState.swift in Sources */,
+				B00000020000000000000022 /* KeyboardViewController.swift in Sources */,
+				B00000020000000000000023 /* KeyboardRootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D00000020000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T00000020000000000000001 /* StickeyKeyboard */;
+			targetProxy = D00000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E00000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		E00000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E00000020000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = StickeyApp/StickeyApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StickeyApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.stickey.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E00000020000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = StickeyApp/StickeyApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StickeyApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.stickey.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E00000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = StickeyKeyboard/StickeyKeyboard.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StickeyKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.stickey.app.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E00000030000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = StickeyKeyboard/StickeyKeyboard.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StickeyKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.stickey.app.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C00000010000000000000001 /* Build configuration list for PBXProject "Stickey" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000010000000000000001 /* Debug */,
+				E00000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000020000000000000001 /* Build configuration list for PBXNativeTarget "Stickey" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000020000000000000001 /* Debug */,
+				E00000020000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000030000000000000001 /* Build configuration list for PBXNativeTarget "StickeyKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000030000000000000001 /* Debug */,
+				E00000030000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000010000000000000001 /* Project object */;
+}
