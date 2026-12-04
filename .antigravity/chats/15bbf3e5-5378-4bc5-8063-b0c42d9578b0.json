@@ -52,6 +52,18 @@
       "created_at": "2026-12-04T14:31:52.067Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "5a24f2fa-f0e8-4632-92d5-200bee3faef7",
+      "role": "user",
+      "content": "The name can be whatever, some features id like to have are like the tiktok sticker ones, where you type some keywords and stickers show up without having to go to the gif tab or somewhere else, they can show up like emojis on a normal keyboard",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-04T14:36:05.754Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
